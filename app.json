@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "prototype",
+    "name": "Face Ledger",
     "slug": "prototype",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -36,6 +36,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "12e8a9ee-a21e-4e52-b106-2fea2da4ce23"
+      }
+    },
+    "owner": "rishav_dhania"
   }
 }
